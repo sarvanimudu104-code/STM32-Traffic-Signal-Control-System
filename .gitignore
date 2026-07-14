@@ -1,0 +1,17 @@
+# Arduino build products
+build/
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE and operating-system files
+.vscode/
+.idea/
+*.code-workspace
+*.user
+.DS_Store
+Thumbs.db
+
+# Local agent metadata
+.agents/
